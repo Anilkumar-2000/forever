@@ -1,0 +1,154 @@
+.collections {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 3rem 0;
+  /* border: 2px solid red; */
+  text-align: center;
+  width: 100%;
+}
+
+.collection-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border: 2px solid red; */
+}
+
+.sorting-container {
+  border: 2px solid #C8C8C8;
+  padding: 0.5rem;
+  outline: none;
+  border-radius: 0.3rem;
+}
+
+.collections-child {
+  display: flex;
+  align-items: start;
+  margin: 3rem 0;
+  /* border: 2px solid blue; */
+  text-align: center;
+  width: 100%;
+}
+
+.collections-left {
+  width: 100%;
+  max-width: 300px;
+}
+
+.collection-title-container {
+  text-align: left;
+  /* border: 2px solid red; */
+  width: 100%;
+}
+
+.collections-categories {
+  border: 2px solid #c8c8c8;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 0.5rem 1rem;
+  width: 90%;
+  line-height: 2;
+  margin-top: 0.5rem;
+  border-radius: 0.5rem;
+}
+
+
+
+
+.category-title {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #707070;
+}
+
+.collection-category-input {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.collection-category-input input {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+
+.collections-right {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.title-container {
+
+  display: flex;
+  align-items: start;
+}
+
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  width: 100%;
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .products-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .collections-child {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin: 3rem 0;
+    /* border: 2px solid blue; */
+    text-align: center;
+    width: 100%;
+  }
+
+  .collections-categories {
+    width: 100%;
+  }
+
+  .collections-left {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .collections-right {
+    flex-direction: column;
+  }
+
+  .collection-top {
+    flex-direction: column;
+    align-items: start;
+  }
+  
+  .title-container {
+    margin-top: 1rem;
+     display: flex;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+  
+  }
+
+
+
+  .sorting-container {
+    width: 100%;
+    margin: 1rem 0;
+   
+  }
+
+
+
+}

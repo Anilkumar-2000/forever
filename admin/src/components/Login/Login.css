@@ -1,0 +1,41 @@
+.admin-login {
+}
+
+.admin-login-child {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+.admin-login-form {
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 5px;
+}
+
+.admin-input {
+  padding: 0.5rem;
+  border: 1px solid #adadad;
+  border-radius: 3px;
+  outline: none;
+}
+
+.admin-login-btn {
+  background-color: black;
+  color: white;
+  transition: transform 1px ease;
+  padding: 0.7rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.admin-login-btn:active {
+  transform: translateY(4px) scale(0.98);
+}

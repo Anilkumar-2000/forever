@@ -1,0 +1,22 @@
+.best-seller-description {
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.best-seller-title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+@media (max-width: 640px) {
+  .best-seller-title-container {
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  
+  }
+}

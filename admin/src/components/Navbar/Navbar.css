@@ -1,0 +1,31 @@
+.admin-navbar {
+  width: 100%;
+}
+
+.admin-navbar-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.admin-navbar-image {
+  width: 8rem;
+}
+
+.admin-navbar-button {
+  background-color: black;
+  color: white;
+  transition: transform 1px ease box-shadow 1px ease;
+  border: none;
+  outline: none;
+  padding: 0.5rem 1rem;
+  width: 7rem;
+  cursor: pointer;
+}
+
+.admin-navbar-button:active {
+  transform: translateY(4px) scale(0.98);
+  border-radius: 10rem;
+}

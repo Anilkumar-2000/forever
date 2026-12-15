@@ -1,0 +1,45 @@
+.title {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.title-child {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   position: relative;
+}
+
+.text1{
+    font-size: 2rem;
+    color: #707070;
+    font-weight: 500;
+    padding-right: 0.5rem;
+    cursor: pointer;
+}
+
+.text2 {
+    font-weight: 600;
+    color: black;
+    font-size: 2rem;
+    padding-right: 1rem;
+    cursor: pointer;
+}
+
+@media (max-width: 640px) {
+    .title-child {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+    .text1 {
+        font-size: 1.3rem;
+    }
+
+    .text2 {
+        font-size: 1.3rem ;
+    }
+}

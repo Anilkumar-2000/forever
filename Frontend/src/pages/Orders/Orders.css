@@ -1,0 +1,80 @@
+.order-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.order-card {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+}
+
+
+.orders-left {
+  display: flex;
+  align-items: start;
+  gap: 0.5rem;
+}
+
+.order-name {
+  font-size: 1.2;
+  font-weight: 600;
+ color: #494949;
+}
+
+
+.orders-sub-left {
+  font-size: 0.8rem;
+  line-height: 2;
+  display: flex;
+  align-items: start;
+  gap: 0.5rem;
+}
+
+.order-date {
+  font-size: 0.8rem;
+}
+
+.order-image {
+ width: 5rem;
+}
+
+.order-date-sub {
+  color: #989898;
+}
+
+.order-center-sub {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.order-center-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  background-color: #00A625;
+  border-radius: 50%;
+}
+
+.order-right {
+  border: 1px solid #BABABA;
+  width: 100px;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.order-hr-line {
+  
+}
+
+@media (max-width: 640px) {
+  .order-card {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(200px, 1fr));
+  gap: 1rem;
+}
+}

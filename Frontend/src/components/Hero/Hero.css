@@ -1,0 +1,89 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid black;
+}
+
+.hero-left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:start;
+ 
+  padding-left: 13rem;
+}
+
+.hero-our-best-sellers {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  
+  
+}
+
+.hr-line {
+  width: 2rem;
+  border: 1px solid black;
+}
+
+
+
+.latest-arrivals {
+    font-size: 3rem;
+    font-family: Playfair;
+}
+
+.hero-shop-now {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  text-align:left;
+}
+
+.hero-right {
+
+  width: 50%;
+}
+
+.hero-image {
+  width: 100%;
+}
+
+
+@media (max-width:768px) {
+    .hero{
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .hero-left {
+        align-items: start;
+        padding-left: 3rem;
+        width: 100%;
+        padding-top: 2rem;
+    }
+
+    .hero-right {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .latest-arrivals {
+        font-size: 2rem;
+       
+    }
+
+    
+    .hero-our-best-sellers .hero-shop-now p {
+        font-size: 0.5rem;
+    }
+
+
+
+
+
+
+
+}

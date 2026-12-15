@@ -1,0 +1,26 @@
+.app-container {
+  width: 100%;
+  margin: 1rem auto;
+}
+
+.sidebar-outlet-container {
+  display: flex;
+  align-items: start;
+}
+
+.outlet-container {
+  width: 100%;
+  max-width: 50%;
+  min-height: 100vh;
+  padding: 1rem 1rem;
+}
+
+
+
+
+@media (max-width: 640px) {
+  .outlet-container {
+    width: 100%;
+    max-width: 100%;
+  }
+}

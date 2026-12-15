@@ -1,0 +1,39 @@
+.policy {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 2rem 0;
+    height: 50vh;
+}
+
+.policy-features {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.policy-img {
+    width: 3rem;
+}
+
+.policy-name {
+    font-size: 1rem;
+}
+
+.policy-description {
+    color: #898989;
+}
+
+
+@media (max-width: 640px) {
+    
+    .policy {
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+          height: 80vh;
+    }
+
+
+
+}

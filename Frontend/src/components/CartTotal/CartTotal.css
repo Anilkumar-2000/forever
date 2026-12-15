@@ -1,0 +1,29 @@
+.cart-totals-main {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  width: 100%;
+}
+
+.title-container {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  align-items: end;
+}
+
+.cart-total-details {
+  line-height: 2.2;
+  width: 100%;
+  max-width: 500px;
+  margin-top: 1rem;
+
+}
+
+.cart-total-details div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+

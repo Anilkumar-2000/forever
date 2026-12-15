@@ -1,0 +1,59 @@
+.subscribe-letter {
+  margin:2rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  line-height: 2;
+}
+
+.subscribe-letter h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color:#373737;
+}
+
+.subscribe-letter p {
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 1rem;
+}
+
+
+.subscribe-letter-input-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width:500px;
+
+}
+
+.subscribe-letter-input {
+    padding: 0.4rem 1rem;
+    width: 100%;
+    border:2px solid #C7C7C7
+}
+
+.subscribe-letter-input-container button {
+    background-color: black;
+    color: white;
+    padding: 0.4rem 1rem;
+}
+
+@media (max-width: 640px) {
+    .subscribe-letter {
+        align-items: center;
+        justify-content: center;
+        line-height: normal;
+    }
+    
+    .subscribe-letter h2 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #373737;
+        text-align: center;
+    }
+
+
+}
